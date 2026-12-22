@@ -2,6 +2,27 @@
 
 Plugin gắn hình nền động **`.webp`** (`<= 4 MiB`, chuyển đổi từ `.mp4` / `.webm`) và **`.svg` động** (`<= 512 KiB`) cho màn hình **Home** và khung **Chat** của Antigravity, hỗ trợ song song cả **Dark & Light** với bảng màu tự động trích xuất từ video/ảnh đạt chuẩn tương phản WCAG AA/AAA.
 
+## Cài đặt nhanh (khi chưa có plugin)
+
+**Yêu cầu:** `git` và **Node.js** (không cần cài thêm gói npm nào).
+
+### Windows (PowerShell)
+```powershell
+git clone https://github.com/Hieu-NM17/antigravity-live-theme.git "$HOME\.gemini\config\plugins\live-theme"
+```
+
+### macOS / Linux (Terminal)
+```bash
+git clone https://github.com/Hieu-NM17/antigravity-live-theme.git "$HOME/.gemini/config/plugins/live-theme"
+```
+
+> **Lưu ý:** Sau khi clone, vào **Customizations > Plugins** trong Antigravity để kiểm tra plugin **Live Theme Studio** đã được bật (nếu chưa thấy, khởi động lại Antigravity).
+>
+> **Cập nhật phiên bản mới:**
+> ```powershell
+> git -C "$HOME\.gemini\config\plugins\live-theme" pull
+> ```
+
 ## 3 cách sử dụng nhanh
 
 ### Cách 1: Giao diện kéo-thả trực quan (Live Theme Studio Web UI)
