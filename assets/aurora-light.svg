@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f8ff"/>
+      <stop offset="55%" stop-color="#eef4ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <radialGradient id="orbCyanL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="58%" stop-color="#0ea5e9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbVioletL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="58%" stop-color="#818cf8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbMintL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#34d399" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbonL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0ea5e9" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#8b5cf6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .drift-a { animation: driftA 22s ease-in-out infinite alternate; }
+    .drift-b { animation: driftB 28s ease-in-out infinite alternate; }
+    .drift-c { animation: driftC 25s ease-in-out infinite alternate; }
+    .wave-1 { animation: waveMove 18s ease-in-out infinite alternate; }
+    .wave-2 { animation: waveMove2 24s ease-in-out infinite alternate; }
+
+    @keyframes driftA {
+      0% { transform: translate(-85px, -35px) scale(1); }
+      100% { transform: translate(120px, 65px) scale(1.16); }
+    }
+    @keyframes driftB {
+      0% { transform: translate(95px, -45px) scale(1.1); }
+      100% { transform: translate(-130px, 75px) scale(0.94); }
+    }
+    @keyframes driftC {
+      0% { transform: translate(-65px, 45px) scale(0.96); }
+      100% { transform: translate(105px, -60px) scale(1.14); }
+    }
+    @keyframes waveMove {
+      0% { transform: translateY(-16px) scaleY(0.96); }
+      100% { transform: translateY(22px) scaleY(1.05); }
+    }
+    @keyframes waveMove2 {
+      0% { transform: translateY(18px) scaleY(1.04); }
+      100% { transform: translateY(-20px) scaleY(0.95); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drift-a, .drift-b, .drift-c, .wave-1, .wave-2 {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <rect width="1600" height="900" fill="url(#skyL)"/>
+
+  <ellipse class="drift-a" cx="440" cy="280" rx="560" ry="380" fill="url(#orbCyanL)"/>
+  <ellipse class="drift-b" cx="1180" cy="320" rx="600" ry="410" fill="url(#orbVioletL)"/>
+  <ellipse class="drift-c" cx="820" cy="640" rx="540" ry="340" fill="url(#orbMintL)"/>
+
+  <path class="wave-1" d="M-100,410 C240,280 560,530 900,380 C1220,240 1440,440 1700,330 L1700,520 C1420,600 1160,420 860,540 C520,670 220,460 -100,570 Z" fill="url(#ribbonL)"/>
+  <path class="wave-2" d="M-100,270 C280,400 620,170 980,310 C1280,430 1480,230 1700,300 L1700,420 C1450,350 1240,530 940,410 C590,270 260,480 -100,370 Z" fill="url(#ribbonL)" opacity="0.72"/>
+</svg>

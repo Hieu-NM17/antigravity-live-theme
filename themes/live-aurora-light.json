@@ -1,0 +1,57 @@
+{
+  "id": "live-aurora-light",
+  "label": "Live Aurora (SVG)",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f9ff",
+    "foreground": "#111827",
+    "primary": "#0369a1",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#075985",
+    "sidebar": "#edf3fc",
+    "card": "#ffffff",
+    "homeGlow": "#0ea5e922",
+    "border": "#0f172a1c",
+    "cardBorder": "#0284c724",
+    "link": "#0369a1",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "sidebarStrong": "#e4ecf9",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#0f172a38",
+    "cardBorderStrong": "#0284c742"
+  },
+  "syntax": {
+    "comment": "#5b6b86",
+    "punctuation": "#475569",
+    "property": "#0369a1",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#be185d",
+    "constant": "#6d28d9",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#1d4ed8",
+    "builtin": "#0e7490",
+    "operator": "#0369a1",
+    "variable": "#1e293b",
+    "attrValue": "#047857",
+    "keyword": "#7c3aed",
+    "function": "#1d4ed8",
+    "className": "#92400e",
+    "regex": "#0f766e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/aurora-light.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    },
+    "chat": {
+      "src": "assets/aurora-light.svg",
+      "rendering": "auto",
+      "opacity": 0.36
+    }
+  }
+}

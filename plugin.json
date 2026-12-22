@@ -1,0 +1,12 @@
+{
+  "name": "live-theme",
+  "displayName": "Live Theme Studio",
+  "version": "1.0.0",
+  "description": "Gắn hình nền động (.webp & .svg) cho màn hình Home và khung Chat ở cả chế độ Dark & Light, tự động trích xuất bảng màu ăn khớp với video/ảnh.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Gắn file .webp hoặc .svg của tôi làm theme động cho Home và Chat",
+    "Mở giao diện Live Theme Studio để kéo thả ảnh động và tự hút màu",
+    "Tạo thêm một theme SVG động mới cho cả chế độ Dark và Light"
+  ]
+}

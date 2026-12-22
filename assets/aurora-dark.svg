@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070b19"/>
+      <stop offset="55%" stop-color="#0d1326"/>
+      <stop offset="100%" stop-color="#090d1a"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#059669" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="62%" stop-color="#a855f7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .drift-a {
+      animation: driftA 22s ease-in-out infinite alternate;
+      transform-origin: 500px 320px;
+    }
+    .drift-b {
+      animation: driftB 28s ease-in-out infinite alternate;
+      transform-origin: 1120px 380px;
+    }
+    .drift-c {
+      animation: driftC 25s ease-in-out infinite alternate;
+      transform-origin: 820px 620px;
+    }
+    .wave-1 {
+      animation: waveMove 18s ease-in-out infinite alternate;
+    }
+    .wave-2 {
+      animation: waveMove2 24s ease-in-out infinite alternate;
+    }
+    .twinkle-1 { animation: pulse 5s ease-in-out infinite; }
+    .twinkle-2 { animation: pulse 7s ease-in-out 1.8s infinite; }
+    .twinkle-3 { animation: pulse 6s ease-in-out 3.1s infinite; }
+
+    @keyframes driftA {
+      0% { transform: translate(-90px, -40px) scale(1); }
+      100% { transform: translate(130px, 70px) scale(1.18); }
+    }
+    @keyframes driftB {
+      0% { transform: translate(100px, -50px) scale(1.12); }
+      100% { transform: translate(-140px, 85px) scale(0.92); }
+    }
+    @keyframes driftC {
+      0% { transform: translate(-70px, 50px) scale(0.95); }
+      100% { transform: translate(110px, -65px) scale(1.15); }
+    }
+    @keyframes waveMove {
+      0% { transform: translateY(-18px) scaleY(0.96); }
+      100% { transform: translateY(24px) scaleY(1.06); }
+    }
+    @keyframes waveMove2 {
+      0% { transform: translateY(20px) scaleY(1.04); }
+      100% { transform: translateY(-22px) scaleY(0.94); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.85; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drift-a, .drift-b, .drift-c, .wave-1, .wave-2, .twinkle-1, .twinkle-2, .twinkle-3 {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <ellipse class="drift-a" cx="460" cy="300" rx="560" ry="380" fill="url(#orbCyan)"/>
+  <ellipse class="drift-b" cx="1160" cy="340" rx="600" ry="410" fill="url(#orbViolet)"/>
+  <ellipse class="drift-c" cx="820" cy="640" rx="540" ry="340" fill="url(#orbEmerald)"/>
+
+  <path class="wave-1" d="M-100,420 C240,290 560,540 900,390 C1220,250 1440,450 1700,340 L1700,540 C1420,620 1160,440 860,560 C520,690 220,480 -100,590 Z" fill="url(#ribbon)"/>
+  <path class="wave-2" d="M-100,280 C280,410 620,180 980,320 C1280,440 1480,240 1700,310 L1700,430 C1450,360 1240,540 940,420 C590,280 260,490 -100,380 Z" fill="url(#ribbon)" opacity="0.7"/>
+
+  <g fill="#e0f2fe">
+    <circle class="twinkle-1" cx="210" cy="160" r="1.8"/>
+    <circle class="twinkle-2" cx="480" cy="110" r="2.2"/>
+    <circle class="twinkle-3" cx="760" cy="190" r="1.6"/>
+    <circle class="twinkle-1" cx="1040" cy="130" r="2.1"/>
+    <circle class="twinkle-2" cx="1350" cy="210" r="1.9"/>
+    <circle class="twinkle-3" cx="310" cy="490" r="1.5"/>
+    <circle class="twinkle-1" cx="1260" cy="520" r="1.7"/>
+    <circle class="twinkle-2" cx="640" cy="390" r="1.4"/>
+  </g>
+</svg>
